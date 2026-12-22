@@ -1,0 +1,365 @@
+{
+ "labels": {
+  "a": "BEGINNER",
+  "b": "PRO"
+ },
+ "voice": "am_michael",
+ "scenes": [
+  {
+   "say": "How beginners versus pros get strong.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "text",
+     "x": 180,
+     "y": 75,
+     "text": "HOW BEGINNERS VS PROS\nGET STRONG",
+     "size": 24,
+     "anim": "none"
+    },
+    {
+     "type": "figure",
+     "x": 90,
+     "y": 450,
+     "side": "a",
+     "pose": "stand",
+     "mood": "neutral",
+     "anim": "none"
+    },
+    {
+     "type": "figure",
+     "x": 270,
+     "y": 450,
+     "side": "b",
+     "pose": "hips",
+     "mood": "smirk",
+     "anim": "none"
+    },
+    {
+     "type": "shape",
+     "x": 180,
+     "y": 240,
+     "items": [
+      {
+       "k": "rect",
+       "at": [
+        -30,
+        -4,
+        60,
+        8
+       ],
+       "fill": "muted"
+      },
+      {
+       "k": "rect",
+       "at": [
+        -44,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      },
+      {
+       "k": "rect",
+       "at": [
+        29,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      }
+     ],
+     "at": "strong"
+    }
+   ],
+   "hold": 0.4,
+   "side": "both"
+  },
+  {
+   "say": "A beginner finds a new workout every Monday.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "figure",
+     "x": 100,
+     "y": 450,
+     "side": "a",
+     "pose": "hold",
+     "mood": "happy"
+    },
+    {
+     "type": "phone",
+     "x": 250,
+     "y": 270,
+     "title": "WORKOUTS",
+     "rows": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+     ],
+     "scale": 0.9,
+     "at": "workout"
+    },
+    {
+     "type": "calendar",
+     "x": 90,
+     "y": 200,
+     "text": "MON",
+     "side": "a",
+     "at": "Monday."
+    }
+   ],
+   "side": "a"
+  },
+  {
+   "say": "By Friday, they have already quit.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "figure",
+     "x": 180,
+     "y": 450,
+     "side": "a",
+     "pose": "sit",
+     "mood": "sad"
+    },
+    {
+     "type": "calendar",
+     "x": 180,
+     "y": 200,
+     "text": "FRI",
+     "side": "a",
+     "at": "Friday,"
+    },
+    {
+     "type": "stamp",
+     "x": 180,
+     "y": 300,
+     "text": "QUIT",
+     "size": 38,
+     "at": "quit.",
+     "anim": "drop"
+    }
+   ],
+   "side": "a"
+  },
+  {
+   "say": "A pro writes down one number.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "figure",
+     "x": 95,
+     "y": 450,
+     "side": "b",
+     "pose": "hold",
+     "mood": "smirk"
+    },
+    {
+     "type": "phone",
+     "x": 245,
+     "y": 270,
+     "title": "LOG",
+     "rows": [
+      "SQUAT 40 KG"
+     ],
+     "at": "writes"
+    },
+    {
+     "type": "check",
+     "x": 325,
+     "y": 150,
+     "at": "number."
+    }
+   ],
+   "side": "b"
+  },
+  {
+   "say": "Then adds a little, week after week.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "shape",
+     "x": 100,
+     "y": 400,
+     "items": [
+      {
+       "k": "rect",
+       "at": [
+        -30,
+        -4,
+        60,
+        8
+       ],
+       "fill": "muted"
+      },
+      {
+       "k": "rect",
+       "at": [
+        -44,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      },
+      {
+       "k": "rect",
+       "at": [
+        29,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      }
+     ]
+    },
+    {
+     "type": "shape",
+     "x": 180,
+     "y": 340,
+     "items": [
+      {
+       "k": "rect",
+       "at": [
+        -30,
+        -4,
+        60,
+        8
+       ],
+       "fill": "muted"
+      },
+      {
+       "k": "rect",
+       "at": [
+        -44,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      },
+      {
+       "k": "rect",
+       "at": [
+        29,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      }
+     ],
+     "at": "little,",
+     "scale": 1.1
+    },
+    {
+     "type": "shape",
+     "x": 265,
+     "y": 270,
+     "items": [
+      {
+       "k": "rect",
+       "at": [
+        -30,
+        -4,
+        60,
+        8
+       ],
+       "fill": "muted"
+      },
+      {
+       "k": "rect",
+       "at": [
+        -44,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      },
+      {
+       "k": "rect",
+       "at": [
+        29,
+        -20,
+        15,
+        40
+       ],
+       "r": 5,
+       "fill": "b"
+      }
+     ],
+     "at": "week",
+     "scale": 1.25
+    },
+    {
+     "type": "text",
+     "x": 180,
+     "y": 160,
+     "text": "+1 KG",
+     "size": 56,
+     "color": "b",
+     "at": "adds"
+    }
+   ],
+   "side": "b"
+  },
+  {
+   "say": "Beginners chase new. Pros chase more.",
+   "bg": "floor",
+   "elements": [
+    {
+     "type": "figure",
+     "x": 90,
+     "y": 450,
+     "side": "a",
+     "pose": "think",
+     "mood": "sad"
+    },
+    {
+     "type": "figure",
+     "x": 270,
+     "y": 450,
+     "side": "b",
+     "pose": "up",
+     "mood": "happy",
+     "at": "Pros"
+    },
+    {
+     "type": "text",
+     "x": 90,
+     "y": 220,
+     "text": "NEW",
+     "size": 34,
+     "color": "a",
+     "at": "new."
+    },
+    {
+     "type": "text",
+     "x": 270,
+     "y": 220,
+     "text": "MORE",
+     "size": 34,
+     "color": "b",
+     "at": "more."
+    }
+   ],
+   "hold": 0.6,
+   "side": "both"
+  }
+ ]
+}
